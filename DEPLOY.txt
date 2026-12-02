@@ -1,0 +1,17 @@
+Sweet Caroline Bakery - deploy to Firebase
+
+One time:
+  1. Install Node.js from nodejs.org
+  2. npm install -g firebase-tools
+  3. firebase login
+
+Every time you change the site (run inside this folder):
+  firebase deploy
+
+This publishes the website (public/index.html) and the security rules (firestore.rules).
+Your site address will be https://carol-sweet-cakes.web.app
+
+In the Firebase console also do once:
+  - Authentication > Sign-in method > Email/Password > Enable
+  - Create the first admin: Firestore > collection "staff" > Document ID = the person's User UID,
+    fields role=admin, email, name (all strings)
